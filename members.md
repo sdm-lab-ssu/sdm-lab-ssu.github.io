@@ -25,6 +25,14 @@ members:
   #     #       interests: ["Scheduling"]
   #     #       email: 
 
+  - name: B.S.–M.S. Combined Program Students
+    list:
+      - full: true
+        list:
+          - name: Eunbeom Heo
+            slug:
+            photo_url: /img/people/person.png
+
   - name: Undergraduate Students
     list:
       - full: true
@@ -45,6 +53,10 @@ members:
             slug:
             photo_url: /img/people/twhan.jpeg
             email: taesoong@soongsil.ac.kr
+
+          - name: Seunghyeok Song
+            slug:
+            photo_url: /img/people/person.png
 
 
   - name: Alumni
