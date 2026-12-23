@@ -32,7 +32,7 @@ members:
           - name: Minseo Kang
             slug:
             photo_url: /img/people/mskang.png
-            interests: ["Scheduling", "Metaheuristics", "Reinforcement Learning"]
+            interests: ["Explainable Reinforcement Learning", "Scheduling"]
             email: leelucky3@soongsil.ac.kr
 
           - name: Woojin Kim
@@ -40,6 +40,11 @@ members:
             photo_url: /img/people/wjkim.png
             interests: ["Metaheuristics"]
             email: gimojin1@soongsil.ac.kr
+
+          - name: Taewon Han
+            slug:
+            photo_url: /img/people/twhan.jpeg
+            email: taesoong@soongsil.ac.kr
 
 
   - name: Alumni
