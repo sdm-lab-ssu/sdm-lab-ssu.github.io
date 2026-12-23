@@ -49,14 +49,14 @@ members:
             interests: ["Metaheuristics"]
             email: gimojin1@soongsil.ac.kr
 
+          - name: Seunghyeok Song
+            slug:
+            photo_url: /img/people/person.png
+
           - name: Taewon Han
             slug:
             photo_url: /img/people/twhan.jpeg
             email: taesoong@soongsil.ac.kr
-
-          - name: Seunghyeok Song
-            slug:
-            photo_url: /img/people/person.png
 
 
   - name: Alumni
