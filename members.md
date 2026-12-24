@@ -32,6 +32,7 @@ members:
           - name: Eunbeom Heo
             slug:
             photo_url: /img/people/person.png
+            email: beoeuheo@gmail.com
 
   - name: Undergraduate Students
     list:
@@ -52,6 +53,7 @@ members:
           - name: Seunghyeok Song
             slug:
             photo_url: /img/people/shsong.jpg
+            email: sshjohn@naver.com
 
           - name: Taewon Han
             slug:
