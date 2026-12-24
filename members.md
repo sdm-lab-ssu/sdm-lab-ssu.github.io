@@ -46,12 +46,12 @@ members:
           - name: Woojin Kim
             slug:
             photo_url: /img/people/wjkim.png
-            interests: ["Metaheuristics"]
+            interests: ["Reinforcement Learning"]
             email: gimojin1@soongsil.ac.kr
 
           - name: Seunghyeok Song
             slug:
-            photo_url: /img/people/person.png
+            photo_url: /img/people/shsong.jpg
 
           - name: Taewon Han
             slug:
