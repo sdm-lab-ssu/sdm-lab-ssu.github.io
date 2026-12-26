@@ -31,7 +31,7 @@ members:
         list:
           - name: Eunbeom Heo
             slug:
-            photo_url: /img/people/person.png
+            photo_url: /img/people/ebheo.jpeg
             email: beoeuheo@gmail.com
 
   - name: Undergraduate Students
